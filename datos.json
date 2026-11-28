@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 27/11/2026 21:46",
+  "ultima_actualizacion": "Última extracción automática: 28/11/2026 20:41",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -291,14 +291,14 @@
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Ponte Fino | NBA",
+      "nombre": "Regístrate y elige tu regalo de bienvenida",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "SÍGUENOS Y MANTENTE EN EL JUEGO",
+      "nombre": "20 freespins por tu aniversario AT",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
