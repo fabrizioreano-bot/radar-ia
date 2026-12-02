@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 01/12/2026 03:23",
+  "ultima_actualizacion": "Última extracción automática: 02/12/2026 11:29",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -277,21 +277,14 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO EN VIVO",
+      "nombre": "TOP CASINO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO",
-      "estado": "Activa",
-      "ganadores": "Automático (Scraping)"
-    },
-    {
-      "operador": "Apuesta-total",
-      "tipo": "Detectada en Web",
-      "nombre": "Promociones",
+      "nombre": "DEPORTES",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
@@ -299,6 +292,13 @@
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
       "nombre": "Lluvia de Premios",
+      "estado": "Activa",
+      "ganadores": "Automático (Scraping)"
+    },
+    {
+      "operador": "Apuesta-total",
+      "tipo": "Detectada en Web",
+      "nombre": "Sorteo camisetas Clásico AT",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
