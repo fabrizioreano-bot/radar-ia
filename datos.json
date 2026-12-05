@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 04/12/2026 21:18",
+  "ultima_actualizacion": "Última extracción automática: 05/12/2026 21:02",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -277,28 +277,28 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "DEPORTES",
+      "nombre": "TOP CASINO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO",
+      "nombre": "TOP CASINO EN VIVO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Apuesta gratis de bienvenida tiendas",
+      "nombre": "BILLETE EXPLOSIVO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Sorteo camisetas Clásico AT",
+      "nombre": "¡Premiaton navideña por Playson!",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
