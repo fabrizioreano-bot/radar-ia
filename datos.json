@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 06/12/2026 21:01",
+  "ultima_actualizacion": "Última extracción automática: 08/12/2026 02:43",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -277,28 +277,28 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO EN VIVO",
+      "nombre": "DEPORTES",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "DEPORTES",
+      "nombre": "TOP CASINO EN VIVO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Promociones",
+      "nombre": "Pragmatic Play's Holiday Prize Express",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "MVPOLLO de la cuota",
+      "nombre": "Recarga los lunes y llévate 50% más en bono",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
