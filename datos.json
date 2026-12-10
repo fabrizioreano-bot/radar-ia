@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 08/12/2026 23:52",
+  "ultima_actualizacion": "Última extracción automática: 10/12/2026 03:51",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -284,21 +284,21 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "DEPORTES",
+      "nombre": "TOP CASINO EN VIVO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Arena de Retos",
+      "nombre": "FINAL LIGA 1 - VUELTA",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "MVPOLLO de la cuota",
+      "nombre": "DESCARGA NUESTRA APP OFICIAL",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
