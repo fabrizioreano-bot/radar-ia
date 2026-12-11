@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 10/12/2026 03:51",
+  "ultima_actualizacion": "Última extracción automática: 11/12/2026 06:18",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -277,28 +277,28 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO",
+      "nombre": "DEPORTES",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO EN VIVO",
+      "nombre": "TOP CASINO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "FINAL LIGA 1 - VUELTA",
+      "nombre": "Jingle cash Playtech",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "DESCARGA NUESTRA APP OFICIAL",
+      "nombre": "Promociones",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
