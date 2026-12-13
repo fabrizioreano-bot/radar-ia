@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 12/12/2026 06:17",
+  "ultima_actualizacion": "Última extracción automática: 13/12/2026 04:59",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -277,28 +277,28 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO",
+      "nombre": "TOP CASINO EN VIVO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "DEPORTES",
+      "nombre": "TOP CASINO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "GUERRA DE CANASTAS",
+      "nombre": "BONO BILLETERA AT BIENVENIDA – 2026",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "¡Premiaton navideña por Playson!",
+      "nombre": "SÍGUENOS Y MANTENTE EN EL JUEGO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
