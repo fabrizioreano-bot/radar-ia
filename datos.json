@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 13/12/2026 04:59",
+  "ultima_actualizacion": "Última extracción automática: 14/12/2026 04:04",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -277,14 +277,14 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO EN VIVO",
+      "nombre": "TOP CASINO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO",
+      "nombre": "DEPORTES",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
@@ -298,7 +298,7 @@
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "SÍGUENOS Y MANTENTE EN EL JUEGO",
+      "nombre": "Duplicamos tu primera recarga",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
