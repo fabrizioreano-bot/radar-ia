@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 15/12/2026 10:27",
+  "ultima_actualizacion": "Última extracción automática: 16/12/2026 06:13",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -284,21 +284,21 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO EN VIVO",
+      "nombre": "DEPORTES",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Compartir Apuesta",
+      "nombre": "GUERRA DE CANASTAS",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "La Carrera de los Renos",
+      "nombre": "MVPOLLO de la cuota",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
