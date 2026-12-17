@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 16/12/2026 21:47",
+  "ultima_actualizacion": "Última extracción automática: 17/12/2026 18:10",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -291,14 +291,14 @@
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Ponte Fino | NBA",
+      "nombre": "La Carrera de los Renos",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "20 freespins por tu aniversario AT",
+      "nombre": "Operación Canasta",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
