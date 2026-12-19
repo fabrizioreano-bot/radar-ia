@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 18/12/2026 17:57",
+  "ultima_actualizacion": "Última extracción automática: 19/12/2026 17:25",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -277,7 +277,7 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "DEPORTES",
+      "nombre": "TOP CASINO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
@@ -291,14 +291,14 @@
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Santa viene el finde! Playtech",
+      "nombre": "SORTEO 4 ENTRADAS DOBLES PARA CHAPA TU MONEY",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Mega Canastón",
+      "nombre": "DICIEMBRE CON BILLETE",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
