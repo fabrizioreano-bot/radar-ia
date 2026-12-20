@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 19/12/2026 17:25",
+  "ultima_actualizacion": "Última extracción automática: 20/12/2026 17:34",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -291,14 +291,14 @@
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "SORTEO 4 ENTRADAS DOBLES PARA CHAPA TU MONEY",
+      "nombre": "Operación Canasta",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "DICIEMBRE CON BILLETE",
+      "nombre": "Combo Bonus",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
