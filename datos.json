@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 21/12/2026 21:23",
+  "ultima_actualizacion": "Última extracción automática: 22/12/2026 19:59",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -284,21 +284,21 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "TOP CASINO",
+      "nombre": "TOP CASINO EN VIVO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "Combo Bonus",
+      "nombre": "BOTÍN NAVIDEÑO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "20 freespins por tu aniversario AT",
+      "nombre": "Jingle cash Playtech",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
