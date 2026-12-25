@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "Última extracción automática: 24/12/2026 19:20",
+  "ultima_actualizacion": "Última extracción automática: 25/12/2026 19:09",
   "operadores": [
     {
       "id": "te-apuesto",
@@ -277,56 +277,28 @@
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "What happened?",
+      "nombre": "TOP CASINO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Doradobet",
       "tipo": "Detectada en Web",
-      "nombre": "Access denied",
-      "estado": "Activa",
-      "ganadores": "Automático (Scraping)"
-    },
-    {
-      "operador": "Betano",
-      "tipo": "Detectada en Web",
-      "nombre": "Lista de cookies",
-      "estado": "Activa",
-      "ganadores": "Automático (Scraping)"
-    },
-    {
-      "operador": "Betano",
-      "tipo": "Detectada en Web",
-      "nombre": "Gestión de preferencias de cookies",
+      "nombre": "DEPORTES",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "La Mecha que Suma",
+      "nombre": "SÍGUENOS Y MANTENTE EN EL JUEGO",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     },
     {
       "operador": "Apuesta-total",
       "tipo": "Detectada en Web",
-      "nombre": "DESCARGA NUESTRA APP OFICIAL",
-      "estado": "Activa",
-      "ganadores": "Automático (Scraping)"
-    },
-    {
-      "operador": "Betsson",
-      "tipo": "Detectada en Web",
-      "nombre": "Casino",
-      "estado": "Activa",
-      "ganadores": "Automático (Scraping)"
-    },
-    {
-      "operador": "Betsson",
-      "tipo": "Detectada en Web",
-      "nombre": "Welcome to Betsafe Canada",
+      "nombre": "¡New year, new win por Playson!",
       "estado": "Activa",
       "ganadores": "Automático (Scraping)"
     }
